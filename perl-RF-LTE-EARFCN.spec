@@ -1,6 +1,6 @@
 Name:           perl-RF-LTE-EARFCN
-Version:        0.03
-Release:        3%{?dist}
+Version:        0.04
+Release:        1%{?dist}
 Summary:        LTE EARFCN Channel Converter to Band and Frequency
 License:        MIT
 Group:          Development/Libraries

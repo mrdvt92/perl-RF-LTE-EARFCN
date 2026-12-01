@@ -26,3 +26,8 @@ ful
 uplink
 ul
 dl
+3GPP
+GPS
+Ligado
+band24
+EARFCNs
