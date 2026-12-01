@@ -53,7 +53,7 @@ sub fdl_low         { shift->entry->[1] };
 
 =head2 noffs_dl
 
-Returns the Offset used for calculating downlink EARFCN of this single table entry.
+Returns the Offset used for calculating downlink EARFCN of this table entry.
 
 =cut
 
@@ -61,7 +61,7 @@ sub noffs_dl        { shift->entry->[2] };
 
 =head2 range_ndl_lower
 
-Returns the lower range downlink EARFCNs of this single table entry.
+Returns the lower range downlink EARFCNs of this table entry.
 
 =cut
 
@@ -69,7 +69,7 @@ sub range_ndl_lower { shift->noffs_dl   };
 
 =head2 range_ndl_upper
 
-Returns the upper range downlink EARFCNs of this single table entry.
+Returns the upper range downlink EARFCNs of this table entry.
 
 =cut
 
@@ -87,7 +87,7 @@ sub ful_low         { shift->entry->[4] };
 
 =head2 noffs_ul
 
-Returns the offset used for calculating uplink EARFCN of this single table entry.
+Returns the offset used for calculating uplink EARFCN of this table entry.
 
 =cut
 
@@ -95,7 +95,7 @@ sub noffs_ul        { shift->entry->[5] };
 
 =head2 range_nul_lower
 
-Returns the lower range uplink EARFCNs of this single table entry.
+Returns the lower range uplink EARFCNs of this table entry.
 
 =cut
 
@@ -103,7 +103,7 @@ sub range_nul_lower { shift->noffs_ul   };
 
 =head2 range_nul_upper
 
-Returns the upper range uplink EARFCNs of this single table entry.
+Returns the upper range uplink EARFCNs of this table entry.
 
 =cut
 

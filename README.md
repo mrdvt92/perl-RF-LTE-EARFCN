@@ -5,13 +5,13 @@ RF::LTE::EARFCN - LTE EARFCN Channel Converter to Band and Frequency
 # SYNOPSIS
 
     use RF::LTE::EARFCN;
-    my $rf = RF::LTE::EARFCN->new(channel=>5110);
-    say for "Channel: "              . $rf->channel,
+    my $rf = RF::LTE::EARFCN->new(band24 => "fcc");
+    say for "Channel: "              . $rf->channel(5110),
             "Channel Type: "         . $rf->channel_type,
             "Band: "                 . $rf->band,
             "Frequency (dl): "       . $rf->fdl,
             "Frequency (ul): "       . $rf->ful,
-            "Frequency Separation: " .  $rf->fs;
+            "Frequency Separation: " . $rf->fs;
 
 # DESCRIPTION
 
@@ -34,6 +34,16 @@ where FUL\_low and NOffs\_UL are given in Table 5.7.3-1 and NUL is the uplink EA
 ## new
 
 # PROPERTIES
+
+## band24
+
+Sets and returns the band24 option configuration.
+
+    my $option = $rf->band24("fcc");
+
+In the USA, the FCC mandates that Band 24 operate a low-power terrestrial network while protecting adjacent GPS frequencies (1559-1610 MHz). According to the [order](https://docs.fcc.gov/public/attachments/fcc-20-48a1.pdf), Ligado developed a standardization plan in 3GPP for the 30 megahertz of spectrum subject to this order, as part of 3GPP Band 24.
+
+Default: "global"
 
 ## channel
 
